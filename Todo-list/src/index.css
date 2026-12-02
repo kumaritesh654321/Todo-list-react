@@ -1,0 +1,130 @@
+body{
+  background-color: #333131;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+.todo-list{
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1{
+  font-size: 4rem;
+  color: white;
+}
+
+.todo-list ol{
+  list-style-type: none;
+  padding: 0;
+}
+button{
+  background-color: #8eb690;
+  color: rgb(17, 16, 16);
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.add-button{
+  background-color: #4be450;
+}
+
+.add-button:hover{
+  background-color: #3cbf3c;
+}
+
+.delete-button{
+  background-color: #f08741;
+}
+
+.delete-button:hover{
+  background-color: #cf5638;
+}
+
+.moveUp-button{
+  background-color: #2e78e6;
+}
+
+.moveUp-button:hover{
+  background-color: blue;
+}
+
+.moveDown-button{
+  background-color: #2e78e6;
+}
+
+.moveDown-button:hover{
+  background-color: blue;
+}
+
+
+input[type="text"]{
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 300px;
+  margin-right: 10px;
+} 
+ol{
+  padding: 0;
+}
+
+li{
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px;
+  background-color: #aab0b9;
+  margin-bottom: 10px;
+  border: 2px solid rgb(116, 112, 112);
+  border-radius: 5px;
+ display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  align-items: center;
+  
+  
+}
+
+.todo-text{
+  flex:1;
+}
+
+.delete-button, .moveUp-button, .moveDown-button{
+  padding: 8px 12px;
+  font-size: 1.4rem;
+  margin-left: 10px;
+}
+
+@media (max-width: 768px){
+  .todo-list{
+    margin-top: 50px;
+  }
+
+  h1{
+    font-size: 3rem;
+  }
+
+  input[type="text"]{
+    width: 200px;
+  }
+
+  li{
+    font-size: 1.2rem;
+    padding: 8px;
+  }
+
+  .delete-button, .moveUp-button, .moveDown-button{
+    padding: 6px 10px;
+    font-size: 1.2rem;
+    margin-left: 5px;
+  }
+  
+}
